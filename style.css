@@ -1,0 +1,199 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Space Mono', monospace;
+      background: #f5f0e8;
+      min-height: 100vh;
+      color: #1a1a1a;
+    }
+
+    .marquee-bar {
+      background: #ff4d4d;
+      color: #fff;
+      font-family: 'VT323', monospace;
+      font-size: 18px;
+      padding: 4px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      letter-spacing: 1px;
+    }
+
+    .marquee-inner {
+      display: inline-block;
+      animation: marquee 18s linear infinite;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .header {
+      text-align: center;
+      padding: 2rem 1rem 1.5rem;
+      border-bottom: 2px dashed #c9b99a;
+    }
+
+    .site-title {
+      font-family: 'VT323', monospace;
+      font-size: 64px;
+      color: #ff4d4d;
+      line-height: 1;
+      letter-spacing: 2px;
+      text-shadow: 3px 3px 0 #ffd166;
+    }
+
+    .site-tagline {
+      font-size: 11px;
+      color: #888;
+      margin-top: 6px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      padding: 10px;
+      background: #fff8ee;
+      border-bottom: 1px solid #e0d5c5;
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .nav a {
+      color: #333;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s;
+    }
+
+    .nav a:hover {
+      border-color: #ff4d4d;
+      color: #ff4d4d;
+    }
+
+    .main {
+      max-width: 680px;
+      margin: 2.5rem auto;
+      padding: 0 1rem;
+    }
+
+    .section-label {
+      font-family: 'VT323', monospace;
+      font-size: 22px;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .products-box {
+      border: 2px solid #1a1a1a;
+      background: #fff;
+      position: relative;
+    }
+
+    .products-box::before {
+      content: '';
+      position: absolute;
+      top: 5px; left: 5px; right: -5px; bottom: -5px;
+      background: #1a1a1a;
+      z-index: -1;
+    }
+
+    .product-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 1px dashed #ddd;
+    }
+
+    .product-row:last-of-type {
+      border-bottom: none;
+    }
+
+    .product-item {
+      padding: 22px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-right: 1px dashed #ddd;
+      transition: background 0.12s;
+    }
+
+    .product-item:last-child {
+      border-right: none;
+    }
+
+    .product-item:hover {
+      background: #fff8ee;
+    }
+
+    .product-name {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .product-price {
+      font-family: 'VT323', monospace;
+      font-size: 26px;
+      color: #ff4d4d;
+    }
+
+    .mixed-bag-row {
+      border-top: 2px solid #1a1a1a;
+      background: #fafafa;
+      padding: 10px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .mixed-bag-text {
+      font-size: 11px;
+      color: #888;
+      letter-spacing: 0.5px;
+    }
+
+    .mixed-bag-price {
+      font-family: 'VT323', monospace;
+      font-size: 20px;
+      color: #aaa;
+    }
+
+    .best-value-badge {
+      font-size: 9px;
+      background: #ffd166;
+      color: #7a5c00;
+      padding: 2px 6px;
+      border-radius: 2px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 2px dashed #c9b99a;
+      font-size: 10px;
+      color: #aaa;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 3rem;
+    }
+
+    .footer a {
+      color: #ff4d4d;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
